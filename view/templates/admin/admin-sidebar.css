@@ -1,0 +1,157 @@
+/* =====================================
+   ADMIN SIDEBAR – SCENTIS THEME
+   File: admin-sidebar.css
+   ===================================== */
+
+:root {
+    --sidebar-bg: #0a1128;
+    --sidebar-dark: #050021;
+    --primary: #141E61;
+    --accent: #f39c12;
+    --accent-light: #FFC107;
+    --text-light: #EEEEEE;
+    --border: #2c3e5f;
+}
+
+/* === MAIN SIDEBAR === */
+.main-sidebar {
+    background: linear-gradient(180deg, var(--sidebar-bg), var(--sidebar-dark)) !important;
+    border-right: 2px solid var(--border);
+    box-shadow: 3px 0 20px rgba(0,0,0,.6);
+    width: 250px;
+}
+
+/* === BRAND LOGO === */
+.brand-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.2rem 1rem;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    border-bottom: 3px solid var(--accent);
+}
+
+.brand-link .logo-pic {
+    height: 21px;
+    filter: drop-shadow(0 0 10px rgba(243,156,18,.6));
+}
+
+/* === SIDEBAR CONTAINER === */
+.sidebar {
+    padding-top: 1rem;
+}
+
+/* === NAV MENU === */
+.nav-sidebar {
+    padding: 0 .5rem;
+}
+
+/* === NAV ITEM === */
+.nav-sidebar .nav-item {
+    margin-bottom: .4rem;
+}
+
+/* === NAV LINK === */
+.nav-sidebar .nav-link {
+    display: flex;
+    align-items: center;
+    padding: .85rem 1rem;
+    border-radius: 12px;
+    color: var(--text-light) !important;
+    transition: all .3s ease;
+    border-left: 4px solid transparent;
+}
+
+/* Hover */
+.nav-sidebar .nav-link:hover {
+    background: rgba(243,156,18,.15);
+    color: var(--accent) !important;
+    transform: translateX(6px);
+    box-shadow: 0 4px 15px rgba(243,156,18,.25);
+    border-left-color: var(--accent);
+}
+
+/* Active */
+.nav-sidebar .nav-link.active {
+    background: linear-gradient(
+        90deg,
+        rgba(243,156,18,.3),
+        rgba(243,156,18,.1)
+    );
+    border-left-color: var(--accent);
+    font-weight: 600;
+    box-shadow: 0 4px 20px rgba(243,156,18,.4);
+}
+
+/* === ICON === */
+.nav-sidebar .nav-icon {
+    font-size: 1.2rem;
+    width: 25px;
+    margin-right: 1rem;
+    color: var(--accent);
+    transition: .3s;
+}
+
+.nav-sidebar .nav-link:hover .nav-icon {
+    transform: scale(1.15);
+}
+
+.nav-sidebar .nav-link.active .nav-icon {
+    color: var(--accent-light);
+}
+
+/* === TEXT === */
+.nav-sidebar .nav-link p {
+    margin: 0;
+    font-size: .95rem;
+    letter-spacing: .3px;
+}
+
+/* === SEPARATOR GARIS HALUS === */
+.nav-item + .nav-item::before {
+    content: '';
+    display: block;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(238,238,238,.1),
+        transparent
+    );
+    margin: .4rem .8rem;
+}
+
+/* === SCROLLBAR === */
+.sidebar::-webkit-scrollbar {
+    width: 8px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+    background: var(--sidebar-dark);
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: linear-gradient(var(--accent), var(--accent-light));
+    border-radius: 10px;
+}
+
+/* === COLLAPSED SIDEBAR (AdminLTE) === */
+.sidebar-mini.sidebar-collapse .main-sidebar {
+    width: 4.6rem !important;
+}
+
+.sidebar-mini.sidebar-collapse .nav-sidebar .nav-link p {
+    display: none;
+}
+
+.sidebar-mini.sidebar-collapse .nav-sidebar .nav-icon {
+    margin-right: 0;
+    font-size: 1.4rem;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+    .brand-link .logo-pic {
+        height: 40px;
+    }
+}

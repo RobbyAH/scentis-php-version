@@ -1,0 +1,152 @@
+/* =====================================
+   SCENTIS ADMIN HEADER / NAVBAR (FINAL)
+   ===================================== */
+
+:root {
+    --header-bg: linear-gradient(90deg, #141E61, #0a1128);
+    --accent: #f39c12;
+    --accent-light: #FFC107;
+    --text-light: #EEEEEE;
+}
+
+/* =========================
+   MAIN NAVBAR
+   ========================= */
+.main-header.navbar {
+    background: var(--header-bg) !important;
+    border-bottom: 2px solid rgba(243, 156, 18, 0.5);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+
+    /* 🔥 FIX UTAMA */
+    display: flex;
+    align-items: center;
+    height: 60px;              /* SATU TINGGI SAJA */
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+/* =========================
+   NAVBAR LEFT & RIGHT
+   ========================= */
+.main-header .navbar-nav {
+    display: flex;
+    align-items: center;
+}
+
+/* Item */
+.main-header .navbar-nav .nav-item {
+    display: flex;
+    align-items: center;
+}
+
+/* Link menu (Home, Contact) */
+.main-header .navbar-nav .nav-link {
+    display: flex;
+    align-items: center;
+    height: 60px;
+    padding: 0 16px;
+    line-height: 1;
+
+    color: var(--text-light) !important;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.main-header .navbar-nav .nav-link:hover {
+    color: var(--accent) !important;
+    text-shadow: 0 0 8px rgba(243, 156, 18, 0.6);
+}
+
+/* Hilangkan padding bawaan bootstrap */
+.navbar-nav > .nav-item > .nav-link {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+/* =========================
+   USER MENU
+   ========================= */
+.user-menu > a {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    height: 60px;
+}
+
+/* Avatar */
+.user-image {
+    border: 2px solid var(--accent);
+    box-shadow: 0 0 10px rgba(243, 156, 18, 0.6);
+    transition: all 0.3s ease;
+    margin-top: 0;
+}
+
+.user-menu:hover .user-image {
+    transform: scale(1.1);
+    box-shadow: 0 0 18px rgba(243, 156, 18, 0.9);
+}
+
+/* Username */
+.user-menu span {
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+/* =========================
+   DROPDOWN MENU
+   ========================= */
+.dropdown-menu {
+    background: linear-gradient(180deg, #0a1128, #050021) !important;
+    border-radius: 12px;
+    border: 1px solid rgba(243, 156, 18, 0.3);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.8);
+    overflow: hidden;
+}
+
+/* Dropdown header */
+.user-header {
+    background: linear-gradient(135deg, #141E61, #f39c12) !important;
+    padding: 1.2rem;
+}
+
+.user-header img {
+    border: 3px solid #fff;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+}
+
+.user-header p {
+    color: #fff;
+    font-weight: 600;
+    margin-top: 0.5rem;
+}
+
+/* Dropdown footer */
+.user-footer {
+    background: #050021;
+    padding: 0.8rem;
+}
+
+/* Logout button */
+.user-footer .btn-info {
+    background: linear-gradient(135deg, #f39c12, #FFC107);
+    border: none;
+    color: #000;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.user-footer .btn-info:hover {
+    background: linear-gradient(135deg, #FFC107, #f39c12);
+    box-shadow: 0 0 12px rgba(243, 156, 18, 0.8);
+    transform: translateY(-2px);
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 768px) {
+    .user-menu span {
+        display: none;
+    }
+}

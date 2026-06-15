@@ -1,0 +1,105 @@
+/* Pastikan selector ini cukup spesifik untuk menimpa gaya yang ada,
+   atau letakkan di file CSS yang dimuat paling akhir. */
+
+body {
+    background-color: #1e1e1e !important; /* Latar belakang utama halaman menjadi gelap */
+    color: #e0e0e0 !important; /* Warna teks default menjadi terang */
+}
+
+.content-wrapper {
+    background-color: #232323 !important; /* Latar belakang area konten */
+    color: #e0e0e0;
+}
+
+.card {
+    background-color: #2c2c2c !important; /* Latar belakang card */
+    color: #e0e0e0;
+    border: 1px solid #444;
+}
+
+.card-header {
+    background-color: #333333 !important;
+    color: #f0f0f0;
+    border-bottom: 1px solid #444;
+}
+
+.card-body {
+    color: #e0e0e0;
+}
+
+/* Untuk tabel */
+.table {
+    color: #e0e0e0 !important; /* Warna teks dalam tabel */
+}
+
+.table thead th {
+    background-color: #383838 !important; /* Latar belakang header tabel */
+    color: #f5f5f5 !important;
+    border-bottom: 1px solid #555 !important;
+}
+
+.table tbody tr {
+    background-color: #2c2c2c !important; /* Latar belakang baris tabel */
+}
+
+.table tbody tr:hover {
+    background-color: #3f3f3f !important; /* Latar belakang baris tabel saat hover */
+}
+
+.table-bordered td,
+.table-bordered th {
+    border: 1px solid #444 !important; /* Border tabel */
+}
+
+/* Untuk input dan select di form dalam modal */
+.modal-content .form-control,
+.modal-content .custom-select {
+    background-color: #333 !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #555 !important;
+}
+
+.modal-content .form-control::placeholder {
+    color: #888 !important;
+}
+
+/* Untuk Modal */
+.modal-content {
+    background-color: #2c2c2c !important; /* Latar belakang modal */
+    color: #e0e0e0;
+}
+
+.modal-header {
+    background-color: #333333 !important;
+    color: #f0f0f0;
+    border-bottom: 1px solid #444;
+}
+
+.modal-header .close {
+    color: #fff !important;
+    text-shadow: none;
+}
+
+.modal-body {
+    color: #e0e0e0;
+}
+
+.modal-footer {
+    border-top: 1px solid #444;
+}
+
+/* Warna teks umum lainnya */
+h1, h2, h3, h4, h5, h6, .card-title {
+    color: #f0f0f0 !important;
+}
+
+.breadcrumb {
+    background-color: transparent; /* Atau sesuaikan warnanya */
+}
+
+/* Anda mungkin juga perlu menyesuaikan warna tombol agar kontrasnya baik */
+/* Contoh:
+.btn-success { ... }
+.btn-warning { ... }
+.btn-danger { ... }
+*/

@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCENTIS Perfume - When Scent Becomes Identity</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --footer-color: #141E61;
+            --primary-color: #EEEEEE;
+            --secondary-color: #0F044C; 
+            --accent-color: #f39c12;
+            --text-dark: #EEEEEE;
+            --text-light: #EEEEEE;
+            --bg-light: #0F044C;
+            --white: #141E61;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Header & Navigation */
+        #header {
+            background: linear-gradient(135deg, rgba(44, 62, 80, 0.95), rgba(52, 73, 94, 0.95)), 
+                        url('https://images.unsplash.com/photo-1541643600914-78b084683601?w=1200') center/cover;
+            color: var(--footer-color);
+            min-height: 100vh;
+            position: relative;
+        }
+
+        #navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 5%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: transparent;
+            box-shadow: none;
+            z-index: 1000;
+            transition: all 0.4s ease;
+        }
+
+        /* Navbar saat di-scroll */
+        #navbar.scrolled {
+            background: rgba(20, 30, 97, 0.98);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .logo-pic {
+            height: 50px;
+            width: auto;
+            transition: transform 0.3s ease;
+        }
+
+        #navbar.scrolled .logo-pic {
+            transform: scale(0.9);
+        }
+
+        .menu {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+        }
+
+        .menu-items a {
+            text-decoration: none;
+            color: var(--primary-color);
+            font-weight: 500;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+        .menu-items a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-color);
+            transition: width 0.3s ease;
+        }
+
+        .menu-items a:hover::after {
+            width: 100%;
+        }
+
+        .menu-items a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Home Section */
+        #home {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 2rem 5%;
+        }
+
+        .home-content {
+            text-align: center;
+            color: var(--primary-color);
+            max-width: 800px;
+        }
+
+        .home-content h2 {
+            font-size: 1.5rem;
+            font-weight: 400;
+            letter-spacing: 3px;
+            margin-bottom: 1rem;
+            opacity: 0.9;
+            animation: fadeInDown 1s ease;
+        }
+
+        .home-content h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 1s ease 0.3s backwards;
+        }
+
+        .home-content h1 b {
+            background: linear-gradient(135deg, var(--accent-color), #FFC107);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .home-content p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+            animation: fadeInUp 1s ease 0.6s backwards;
+        }
+
+        .home-content button {
+            background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
+            color: var(--primary-color);
+            border: none;
+            padding: 1rem 2.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            animation: fadeInUp 1s ease 0.9s backwards;
+        }
+
+        .home-content button:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 10px 30px rgba(243, 156, 18, 0.4);
+        }
+
+        .home-content button a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .home-content button img {
+            width: 20px;
+            filter: brightness(0) invert(1);
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Main Heading */
+        .main-heading {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5rem;
+            text-align: center;
+            margin: 4rem 0 2rem;
+            color: var(--primary-color);
+            letter-spacing: 2px;
+        }
+
+        .main-content {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 3rem;
+            padding: 0 2rem;
+            font-size: 1.1rem;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        /* Products Section */
+        #products {
+            padding: 4rem 5% 6rem;
+            background: var(--bg-light);
+        }
+
+        .products-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .product {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            padding-bottom: 1.5rem;
+        }
+
+        .product:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(243, 156, 18, 0.3);
+        }
+
+        .product-img {
+            position: relative;
+            height: 300px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .product-img-1 { background-image: url('https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=500'); }
+        .product-img-2 { background-image: url('https://images.unsplash.com/photo-1594035910387-fea47794261f?w=500'); }
+        .product-img-3 { background-image: url('https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=500'); }
+        .product-img-4 { background-image: url('https://images.unsplash.com/photo-1547887537-6158d64c35b3?w=500'); }
+        .product-img-5 { background-image: url('https://images.unsplash.com/photo-1541643600914-78b084683601?w=500'); }
+        .product-img-6 { background-image: url('https://images.unsplash.com/photo-1590736969955-71cc94901144?w=500'); }
+
+        .like {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            width: 30px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            filter: brightness(0) invert(1) drop-shadow(0 2px 5px rgba(0,0,0,0.3));
+        }
+
+        .like:hover {
+            transform: scale(1.3) rotate(10deg);
+        }
+
+        .product-name {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.3rem;
+            margin: 1.5rem 1.5rem 0.5rem;
+            color: var(--primary-color);
+        }
+
+        .product-type {
+            margin: 0 1.5rem 0.5rem;
+            color: var(--text-light);
+            font-size: 0.95rem;
+            opacity: 0.8;
+        }
+
+        .product-price {
+            margin: 0 1.5rem 1rem;
+            color: var(--accent-color);
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+
+        .add-to-bag {
+            margin: 0 1.5rem;
+            width: calc(100% - 3rem);
+            padding: 0.8rem;
+            background: var(--primary-color);
+            color: var(--secondary-color);
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .add-to-bag:hover {
+            background: var(--accent-color);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        /* About Section */
+        #about {
+            padding: 4rem 5% 6rem;
+            background: var(--white);
+        }
+
+        .sub-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            max-width: 1400px;
+            margin: 3rem auto 0;
+        }
+
+        .about-container {
+            background: var(--bg-light);
+            padding: 2.5rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .about-container:hover {
+            transform: translateY(-8px);
+        }
+
+        .about-container h2 {
+            font-family: 'Poppins', sans-serif;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        .figure {
+            width: 80px;
+            margin: 1rem auto;
+        }
+
+        .para {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin: 1.5rem 0;
+        }
+
+        /* Contact Section */
+        #contact {
+            padding: 4rem 5% 6rem;
+            background: var(--bg-light);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 3rem;
+            max-width: 1200px;
+            margin: 3rem auto 0;
+        }
+
+        .contact-content {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .content {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .content:hover {
+            transform: translateX(10px);
+        }
+
+        .icon img {
+            width: 40px;
+        }
+
+        .text h2 {
+            font-family: 'Poppins', sans-serif;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .text p {
+            color: var(--text-light);
+        }
+
+        .contact-form {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        #contact-form h2 {
+            font-family: 'Poppins', sans-serif;
+            color: var(--primary-color);
+            margin-bottom: 2rem;
+            font-size: 1.8rem;
+        }
+
+        .input-box {
+            position: relative;
+            margin-bottom: 2rem;
+        }
+
+        .input-box input,
+        .input-box textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid rgba(238, 238, 238, 0.3);
+            background: rgba(238, 238, 238, 0.1);
+            color: var(--primary-color);
+            border-radius: 8px;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.3s ease;
+        }
+
+        .input-box textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .input-box input:focus,
+        .input-box textarea:focus {
+            border-color: var(--accent-color);
+            background: rgba(238, 238, 238, 0.15);
+        }
+
+        .input-box span {
+            position: absolute;
+            left: 1rem;
+            top: 1rem;
+            color: var(--text-light);
+            pointer-events: none;
+            transition: all 0.3s ease;
+        }
+
+        .input-box input:focus ~ span,
+        .input-box input:valid ~ span,
+        .input-box textarea:focus ~ span,
+        .input-box textarea:valid ~ span {
+            top: -0.8rem;
+            left: 0.8rem;
+            font-size: 0.85rem;
+            background: var(--white);
+            padding: 0 0.5rem;
+            color: var(--accent-color);
+        }
+
+        .input-box input[type="submit"] {
+            background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
+            color: var(--primary-color);
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            transition: transform 0.3s ease;
+        }
+
+        .input-box input[type="submit"]:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 20px rgba(243, 156, 18, 0.4);
+        }
+
+        /* Footer */
+        #footer {
+            background: var(--footer-color);
+            color: var(--primary-color);
+            padding: 3rem 5% 1.5rem;
+            text-align: center;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-icon {
+            width: 35px;
+            transition: transform 0.3s ease;
+            filter: brightness(0) invert(1);
+        }
+
+        .icons:hover .footer-icon {
+            transform: translateY(-8px) rotate(10deg);
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .link a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .link a:hover {
+            color: var(--accent-color);
+        }
+
+        .license {
+            color: rgba(238, 238, 238, 0.7);
+            font-size: 0.9rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(238, 238, 238, 0.2);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            #navbar {
+                padding: 1rem 5%;
+            }
+
+            .menu {
+                gap: 1.5rem;
+            }
+
+            .home-content h1 {
+                font-size: 2rem;
+            }
+
+            .home-content h2 {
+                font-size: 1rem;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .main-heading {
+                font-size: 2rem;
+            }
+
+            .products-container {
+                grid-template-columns: 1fr;
+            }
+
+            .sub-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .menu {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .home-content h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <!-- Navbar -->
+        <nav id="navbar">
+            <div class="logo">
+                <img class="logo-pic" src="assets/images/logoscen.png" alt="SCENTIS Logo">
+            </div>
+            <ul class="menu">
+                <li class="menu-items"><a href="#header">Home</a></li>
+                <li class="menu-items"><a href="#products">Products</a></li>
+                <li class="menu-items"><a href="#about">About</a></li>
+                <li class="menu-items"><a href="#contact">Contact</a></li>
+                <li class="menu-items"><a href="#login">Login</a></li>
+            </ul>
+        </nav>
+
+        <!-- Home -->
+        <main id="home">
+            <div class="home-content">
+                <h2>TEMUKAN AROMA DIRIMU</h2>
+                <h1>ENJOY <b>50% OFF</b><br>ON SELECTED FRAGRANCES</h1>
+                <p>SCENTIS — When Scent Becomes Identity</p>
+                <button>
+                    <a href="#products">View All Product</a>
+                    <img src="https://via.placeholder.com/20/EEEEEE/EEEEEE" alt="Arrow">
+                </button>
+            </div>
+        </main>
+    </header>
+
+    <!-- Products -->
+    <article id="products">
+        <h1 class="main-heading">HOT PRODUCTS</h1>
+        <div class="products-container">
+            <div class="product">
+                <div class="product-img product-img-1">
+                    <img class="like" src="https://via.placeholder.com/30/ff0000/ff0000?text=♥" alt="Like">
+                </div>
+                <h3 class="product-name">ECLAT NOIR</h3>
+                <p class="product-type">Eau de Parfum</p>
+                <h4 class="product-price">IDR 250.000</h4>
+                <button class="add-to-bag">BUY NOW</button>
+            </div>
+
+            <div class="product">
+                <div class="product-img product-img-2">
+                    <img class="like" src="https://via.placeholder.com/30/ff0000/ff0000?text=♥" alt="Like">
+                </div>
+                <h3 class="product-name">AURA BLOOM</h3>
+                <p class="product-type">Eau de Parfum</p>
+                <h4 class="product-price">IDR 250.000</h4>
+                <button class="add-to-bag">BUY NOW</button>
+            </div>
+
+            <div class="product">
+                <div class="product-img product-img-3">
+                    <img class="like" src="https://via.placeholder.com/30/ff0000/ff0000?text=♥" alt="Like">
+                </div>
+                <h3 class="product-name">CITRUS REVERIE</h3>
+                <p class="product-type">Extrait de Parfum</p>
+                <h4 class="product-price">IDR 300.000</h4>
+                <button class="add-to-bag">BUY NOW</button>
+            </div>
+
+            <div class="product">
+                <div class="product-img product-img-4">
+                    <img class="like" src="https://via.placeholder.com/30/ff0000/ff0000?text=♥" alt="Like">
+                </div>
+                <h3 class="product-name">NOIR FLAME</h3>
+                <p class="product-type">Extrait de Parfum</p>
+                <h4 class="product-price">IDR 250.000</h4>
+                <button class="add-to-bag">BUY NOW</button>
+            </div>
+
+            <div class="product">
+                <div class="product-img product-img-5">
+                    <img class="like" src="https://via.placeholder.com/30/ff0000/ff0000?text=♥" alt="Like">
+                </div>
+                <h3 class="product-name">SILKEN HAZE</h3>
+                <p class="product-type">Eau de Parfum</p>
+                <h4 class="product-price">IDR 250.000</h4>
+                <button class="add-to-bag">BUY NOW</button>
+            </div>
+
+            <div class="product">
+                <div class="product-img product-img-6">
+                    <img class="like" src="https://via.placeholder.com/30/ff0000/ff0000?text=♥" alt="Like">
+                </div>
+                <h3 class="product-name">OCEANIC SOUL</h3>
+                <p class="product-type">Extrait de Parfum</p>
+                <h4 class="product-price">IDR 300.000</h4>
+                <button class="add-to-bag">BUY NOW</button>
+            </div>
+
+            <div class="product">
+                <div class="product-img product-img-6">
+                    <img class="like" src="https://via.placeholder.com/30/ff0000/ff0000?text=♥" alt="Like">
+                </div>
+                <h3 class="product-name">OCEANIC SOUL</h3>
+                <p class="product-type">Extrait de Parfum</p>
+                <h4 class="product-price">IDR 300.000</h4>
+                <button class="add-to-bag">BUY NOW</button>
+            </div>
+
+            <div class="product">
+                <div class="product-img product-img-6">
+                    <img class="like" src="https://via.placeholder.com/30/ff0000/ff0000?text=♥" alt="Like">
+                </div>
+                <h3 class="product-name">OCEANIC SOUL</h3>
+                <p class="product-type">Extrait de Parfum</p>
+                <h4 class="product-price">IDR 300.000</h4>
+                <button class="add-to-bag">BUY NOW</button>
+            </div>
+
+        </div>
+    </article>
+
+    <!-- About -->
+    <section id="about">
+        <h1 class="main-heading">About Us</h1>
+        <p class="main-content">
+            SCENTIS lahir dari keyakinan bahwa setiap individu memiliki aroma khas yang merepresentasikan kepribadiannya.
+            Kami menghadirkan koleksi parfum yang dirancang dengan perpaduan aroma berkualitas tinggi — elegan, modern, dan tahan lama — untuk menemani setiap langkah dan cerita hidupmu.
+        </p>
+        
+        <figure class="sub-content">
+            <div class="about-container">
+                <h2><b>FILOSOFI KAMI</b></h2>
+                <img class="figure" src="https://via.placeholder.com/80/EEEEEE/0F044C?text=🌟" alt="Icon">
+                <p class="para">
+                    Setiap aroma memiliki makna. SCENTIS percaya bahwa parfum bukan sekadar wangi, tapi cara seseorang mengekspresikan jati diri dan suasana hatinya.
+                </p>
+                <button class="add-to-bag">Read More</button>
+            </div>
+
+            <div class="about-container">
+                <h2><b>KUALITAS PREMIUM</b></h2>
+                <img class="figure" src="https://via.placeholder.com/80/EEEEEE/0F044C?text=💎" alt="Icon">
+                <p class="para">
+                    Kami menggunakan bahan pilihan dari seluruh dunia dan meraciknya dengan teliti. Setiap parfum SCENTIS dirancang agar tahan lama, lembut, dan berkelas di setiap semprotan.
+                </p>
+                <button class="add-to-bag">Read More</button>
+            </div>
+
+            <div class="about-container">
+                <h2><b>IDENTITAS AROMA</b></h2>
+                <img class="figure" src="https://via.placeholder.com/80/EEEEEE/0F044C?text=✨" alt="Icon">
+                <p class="para">
+                    Setiap botol SCENTIS diciptakan untuk membangkitkan kenangan dan menciptakan kesan. Karena bagi kami, aroma bukan sekadar wewangian — tapi identitasmu.
+                </p>
+                <button class="add-to-bag">Read More</button>
+            </div>
+        </figure> 
+    </section>
+
+   <!-- Contact -->
+<section id="contact">
+    <h1 class="main-heading">Contact Us</h1>
+    <p class="main-content">
+        Hubungi kami untuk informasi lebih lanjut tentang produk SCENTIS
+    </p>
+
+    <div class="contact-container">
+
+        <!-- LEFT : CONTACT INFO -->
+        <div class="contact-content">
+
+            <div class="content">
+                <div class="icon">🏠</div>
+                <div class="text">
+                    <h2>Address</h2>
+                    <p>74700 Jl. H. Jayun, Arif, Cilincing</p>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="icon">📞</div>
+                <div class="text">
+                    <h2>Phone</h2>
+                    <p>+62 821-2442-4211</p>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="icon">📧</div>
+                <div class="text">
+                    <h2>Email</h2>
+                    <p>reja_arip@gmail.com</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- RIGHT : FORM -->
+        <div class="contact-form">
+            <form id="contact-form">
+                <h2>Send Message</h2>
+
+                <div class="input-box">
+                    <input type="text" required>
+                    <span>Full Name</span>
+                </div>
+
+                <div class="input-box">
+                    <input type="email" required>
+                    <span>Email</span>
+                </div>
+
+                <div class="input-box">
+                    <textarea required></textarea>
+                    <span>Type your Message...</span>
+                </div>
+
+                <input type="submit" value="Send">
+            </form>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer id="footer">
+        <figure class="social-icons">
+            <a href="https://www.facebook.com" class="icons" target="_blank">
+                <img class="footer-icon" src="https://via.placeholder.com/35/EEEEEE/EEEEEE?text=f" alt="Facebook">
+            </a>
+            <a href="https://www.instagram.com" class="icons" target="_blank">
+                <img class="footer-icon" src="https://via.placeholder.com/35/EEEEEE/EEEEEE?text=IG" alt="Instagram">
+            </a>
+            <a href="https://www.twitter.com" class="icons" target="_blank">
+                <img class="footer-icon" src="https://via.placeholder.com/35/EEEEEE/EEEEEE?text=X" alt="Twitter">
+            </a>
+            <a href="https://www.youtube.com" class="icons" target="_blank">
+                <img class="footer-icon" src="https://via.placeholder.com/35/EEEEEE/EEEEEE?text=YT" alt="YouTube">
+            </a>
+            <a href="https://wa.me/6282124424211" class="icons" target="_blank">
+                <img class="footer-icon" src="https://via.placeholder.com/35/EEEEEE/EEEEEE?text=WA" alt="WhatsApp">
+            </a>
+        </figure>
+
+        <ul class="nav-links">
+            <li class="link"><a href="#header">Home</a></li>
+            <li class
