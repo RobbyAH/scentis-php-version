@@ -11,7 +11,7 @@
 ╚══════╝ ╚═════╝╚══════╝╚═╝  ╚═══╝   ╚═╝   ╚═╝╚══════╝
 ```
 
-### ✨ *When Scent Becomes Identity* ✨
+### ✨ _When Scent Becomes Identity_ ✨
 
 <br/>
 
@@ -57,27 +57,29 @@ Proyek ini merupakan sistem e-commerce lengkap yang mencakup manajemen produk, k
 ## 🎯 Fitur Utama
 
 ### 🛍️ Untuk Pelanggan
-| Fitur | Deskripsi |
-|-------|-----------|
-| 🔍 **Pencarian Produk** | Cari parfum secara real-time langsung dari navbar |
-| 🛒 **Keranjang Belanja** | Tambah, kelola, dan update item di keranjang |
-| ❤️ **Wishlist / Favorit** | Simpan produk favorit untuk dibeli nanti |
-| 👗 **Filter Kategori** | Saring produk berdasarkan Women's, Men's, atau Unisex |
-| 📦 **Detail Produk** | Halaman detail lengkap dengan gambar, deskripsi, dan review |
-| ⭐ **Rating & Ulasan** | Beri penilaian dan ulasan setelah pembelian |
-| 🧾 **Checkout & Pembayaran** | Proses checkout dengan upload bukti pembayaran |
-| 📊 **Riwayat Order** | Lacak status pesanan dari pending hingga selesai |
-| 👤 **Manajemen Profil** | Update data diri dan foto profil |
-| 🔑 **Lupa Password** | Reset password via OTP |
+
+| Fitur                        | Deskripsi                                                   |
+| ---------------------------- | ----------------------------------------------------------- |
+| 🔍 **Pencarian Produk**      | Cari parfum secara real-time langsung dari navbar           |
+| 🛒 **Keranjang Belanja**     | Tambah, kelola, dan update item di keranjang                |
+| ❤️ **Wishlist / Favorit**    | Simpan produk favorit untuk dibeli nanti                    |
+| 👗 **Filter Kategori**       | Saring produk berdasarkan Women's, Men's, atau Unisex       |
+| 📦 **Detail Produk**         | Halaman detail lengkap dengan gambar, deskripsi, dan review |
+| ⭐ **Rating & Ulasan**       | Beri penilaian dan ulasan setelah pembelian                 |
+| 🧾 **Checkout & Pembayaran** | Proses checkout dengan upload bukti pembayaran              |
+| 📊 **Riwayat Order**         | Lacak status pesanan dari pending hingga selesai            |
+| 👤 **Manajemen Profil**      | Update data diri dan foto profil                            |
+| 🔑 **Lupa Password**         | Reset password via OTP                                      |
 
 ### 🔧 Untuk Admin
-| Fitur | Deskripsi |
-|-------|-----------|
-| 📊 **Dashboard** | Overview statistik penjualan dan pengguna |
-| 💎 **Master Parfum** | Tambah, edit, dan hapus produk parfum |
-| 👥 **Data Member** | Kelola semua akun pengguna |
-| 📋 **Transaksi** | Pantau dan kelola semua transaksi |
-| ✅ **Konfirmasi Pembayaran** | Verifikasi pembayaran dari pelanggan |
+
+| Fitur                        | Deskripsi                                 |
+| ---------------------------- | ----------------------------------------- |
+| 📊 **Dashboard**             | Overview statistik penjualan dan pengguna |
+| 💎 **Master Parfum**         | Tambah, edit, dan hapus produk parfum     |
+| 👥 **Data Member**           | Kelola semua akun pengguna                |
+| 📋 **Transaksi**             | Pantau dan kelola semua transaksi         |
+| ✅ **Konfirmasi Pembayaran** | Verifikasi pembayaran dari pelanggan      |
 
 ---
 
@@ -130,14 +132,14 @@ scentis5/
 
 <div align="center">
 
-| Layer | Teknologi |
-|-------|-----------|
+| Layer        | Teknologi                         |
+| ------------ | --------------------------------- |
 | **Frontend** | HTML5, CSS3 (Vanilla), JavaScript |
-| **Backend** | PHP (Native / Procedural) |
-| **Database** | MySQL (via MySQLi) |
-| **Fonts** | Google Fonts — Poppins, Roboto |
-| **Icons** | Google Material Icons |
-| **Maps** | Google Maps Embed API |
+| **Backend**  | PHP (Native / Procedural)         |
+| **Database** | MySQL (via MySQLi)                |
+| **Fonts**    | Google Fonts — Poppins, Roboto    |
+| **Icons**    | Google Material Icons             |
+| **Maps**     | Google Maps Embed API             |
 
 </div>
 
@@ -146,13 +148,16 @@ scentis5/
 ## 🚀 Cara Instalasi
 
 ### Prasyarat
+
 Pastikan kamu sudah menginstall:
+
 - ✅ [XAMPP](https://www.apachefriends.org/) / [Laragon](https://laragon.org/) (PHP + MySQL + Apache)
 - ✅ Web Browser modern (Chrome, Firefox, Edge)
 
 ### Langkah Instalasi
 
 **1. Clone atau Download Proyek**
+
 ```bash
 # Jika menggunakan Git
 git clone https://github.com/username/scentis.git
@@ -161,11 +166,13 @@ git clone https://github.com/username/scentis.git
 ```
 
 **2. Pindahkan ke Direktori Server**
+
 ```
 C:\xampp\htdocs\scentis5\
 ```
 
 **3. Import Database**
+
 ```sql
 -- Buka phpMyAdmin di browser: http://localhost/phpmyadmin
 -- Buat database baru bernama: db_parfum
@@ -175,6 +182,7 @@ C:\xampp\htdocs\scentis5\
 **4. Konfigurasi Database**
 
 Edit file `Config/Database.php`:
+
 ```php
 $host = "localhost";
 $user = "root";         // sesuaikan username MySQL
@@ -183,6 +191,7 @@ $db   = "db_parfum";
 ```
 
 **5. Jalankan Aplikasi**
+
 ```
 Buka browser dan akses: http://localhost/scentis5/index2.php
 ```
@@ -193,14 +202,14 @@ Buka browser dan akses: http://localhost/scentis5/index2.php
 
 Nama database: **`db_parfum`**
 
-| Tabel | Deskripsi |
-|-------|-----------|
-| `tb_parfum` | Data produk parfum (nama, kategori, harga, stok, gambar) |
-| `tb_user` | Data akun pengguna (member & admin) |
-| `tb_favorit` | Daftar produk favorit per user |
-| `tb_transaksi` | Data transaksi / order pelanggan |
-| `tb_detail_transaksi` | Detail item per transaksi |
-| `tb_rating` | Ulasan dan rating produk dari pelanggan |
+| Tabel                 | Deskripsi                                                |
+| --------------------- | -------------------------------------------------------- |
+| `tb_parfum`           | Data produk parfum (nama, kategori, harga, stok, gambar) |
+| `tb_user`             | Data akun pengguna (member & admin)                      |
+| `tb_favorit`          | Daftar produk favorit per user                           |
+| `tb_transaksi`        | Data transaksi / order pelanggan                         |
+| `tb_detail_transaksi` | Detail item per transaksi                                |
+| `tb_rating`           | Ulasan dan rating produk dari pelanggan                  |
 
 ---
 
@@ -209,11 +218,13 @@ Nama database: **`db_parfum`**
 Sistem SCENTIS memiliki **2 level akses**:
 
 ### 👑 Admin
+
 - Login via: `/loginAdmin.php`
 - Akses penuh ke panel admin (`/view/admin/`)
 - Dapat mengelola produk, member, dan transaksi
 
 ### 🛍️ Member
+
 - Login via: `/login.php`
 - Dapat berbelanja, menambahkan ke favorit, dan memberi ulasan
 - Dapat mengelola profil dan melihat riwayat pesanan
@@ -223,6 +234,7 @@ Sistem SCENTIS memiliki **2 level akses**:
 ## 📄 Halaman & Fitur
 
 ### 🏠 Beranda (`index2.php`)
+
 - Hero section dengan **video background** parfum yang elegan
 - Slider produk **Women's** dan **Men's** secara terpisah
 - Fitur pencarian produk real-time
@@ -230,22 +242,26 @@ Sistem SCENTIS memiliki **2 level akses**:
 - Section **Contact** dengan peta Google Maps dan form pesan
 
 ### 🛒 Produk (`products.php`)
+
 - Tampilkan semua koleksi parfum
 - Filter berdasarkan kategori: Wanita, Pria, Unisex
 
 ### 📦 Detail Produk (`detail_produk.php`)
+
 - Gambar produk, deskripsi lengkap
 - Volume, kategori, harga, dan stok
 - Tombol tambah ke keranjang & wishlist
 - Sistem rating & review dari pembeli
 
 ### 💳 Checkout & Pembayaran
+
 - Review item di keranjang
 - Input data pengiriman
 - Upload bukti transfer pembayaran
 - Notifikasi status pesanan
 
 ### 👨‍💼 Admin Panel (`view/admin/`)
+
 - Dashboard statistik
 - CRUD produk parfum dengan upload gambar
 - Manajemen data member
@@ -256,12 +272,14 @@ Sistem SCENTIS memiliki **2 level akses**:
 ## 📸 Tampilan Web
 
 > 🎨 Desain mengusung tema **Dark Luxury** dengan palet:
+>
 > - 🔵 **Background**: `#050021` (Deep Navy)
 > - 🔷 **Card/Header**: `#141E61` (Dark Blue)
 > - ✨ **Aksen**: `#f39c12` (Golden Amber)
 > - 🔤 **Teks**: `#EEEEEE` (Off White)
 
 **Fitur Visual:**
+
 - ✅ Video background hero section yang sinematik
 - ✅ Navbar transparan yang berubah solid saat scroll
 - ✅ Product card hover animation (lift up effect)
@@ -273,18 +291,6 @@ Sistem SCENTIS memiliki **2 level akses**:
 
 ---
 
-## 📞 Kontak
-
-<div align="center">
-
-| Info | Detail |
-|------|--------|
-| 📍 **Alamat** | Jl. H. Jayun, Arif, Cilincing — Jakarta |
-| 📱 **Telepon** | +62 821-2442-4211 |
-| 📧 **Email** | reja_arip@gmail.com |
-
-</div>
-
 ---
 
 <div align="center">
@@ -293,8 +299,8 @@ Sistem SCENTIS memiliki **2 level akses**:
 
 **Made with ❤️ & ✨ for SCENTIS**
 
-*"Setiap botol SCENTIS diciptakan untuk membangkitkan kenangan.*
-*Aroma bukan sekadar wewangian — tapi identitasmu."*
+_"Setiap botol SCENTIS diciptakan untuk membangkitkan kenangan._
+_Aroma bukan sekadar wewangian — tapi identitasmu."_
 
 <br/>
 
